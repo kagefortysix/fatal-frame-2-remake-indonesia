@@ -1,0 +1,23 @@
+[package]
+name = "ff2r-indonesia-installer"
+version = "1.0.0"
+edition = "2021"
+description = "Installer Mod Terjemahan Bahasa Indonesia untuk FATAL FRAME II: Crimson Butterfly REMAKE (v1.04)"
+authors = ["kagefortysix"]
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "ico"] }
+rfd = "0.15"
+sha2 = "0.10"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+winreg = "0.55"
+open = "5.3"
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

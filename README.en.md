@@ -44,9 +44,10 @@ A complete **Indonesian (Bahasa Indonesia)** translation mod for **FATAL FRAME I
    ```powershell
    python ff2r_tool.py --game-dir "YOUR_GAME_FOLDER" uninstall
    ```
-4. To compile the standalone Windows installer (`.exe`) using **Inno Setup 6**:
+4. To compile the standalone native Rust GUI installer (`.exe`):
    ```powershell
-   ISCC.exe installer\ff2r_id_setup.iss
+   cd installer_rust
+   cargo build --release
    ```
 
 ## Contributing & Improving Translations
@@ -54,8 +55,10 @@ A complete **Indonesian (Bahasa Indonesia)** translation mod for **FATAL FRAME I
 - For quick overrides, you can also add entries to `translations/fixes.json` using the format `{"CATEGORY:INDEX": "Updated text"}`.
 - After editing, run `python ff2r_tool.py validate` to verify that all control tags and placeholders remain intact before opening a Pull Request or rebuilding.
 
-## VirusTotal Note (False Positive)
-The `.exe` installer is built with **Inno Setup 6** and is **100% open-source** (source script available at [`installer/ff2r_id_setup.iss`](installer/ff2r_id_setup.iss)). Because the executable is unsigned (no paid Code Signing certificate) and bundles the compressed `archive_06.lnk` game archive, a few minor AI-based heuristic scanners on VirusTotal may report a false positive, while **Microsoft Defender** and all major antivirus engines report it as clean. If you prefer not to run any `.exe`, you can use the **Manual ZIP (`FF2R-BahasaIndonesia-Manual-vX.X.X.zip`)**, which contains no executables at all.
+## Installer Security & Verification
+The `.exe` installer is written in **Rust** (native x64) and is **100% open-source** ([`installer_rust/src/main.rs`](installer_rust/src/main.rs)).
+- **VirusTotal Scan (`v1.0.0`)**: [View on VirusTotal](https://www.virustotal.com/gui/file/24bf249e8b9b41e54658e4f01db2e358108e91a565ea1762d373339b688ce8fb)
+- **SHA-256**: `24bf249e8b9b41e54658e4f01db2e358108e91a565ea1762d373339b688ce8fb`
 
 ## Disclaimer
 This project is a free, non-commercial fan translation mod and is not affiliated with KOEI TECMO GAMES. All game copyrights and original assets belong to their respective owners.

@@ -7,6 +7,7 @@ translations_v100_archive/
 translate_workflow.py
 validation_report.json
 installer/assets/mod_payload.zip
+installer_rust/target/
 *.zip
 *.exe
 
