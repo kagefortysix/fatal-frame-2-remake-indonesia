@@ -1,4 +1,9 @@
-﻿# FATAL FRAME II: Crimson Butterfly REMAKE — Mod Bahasa Indonesia
+﻿<p align="left">
+  <a href="README.md"><img src="https://img.shields.io/badge/Bahasa%20Indonesia-Aktif-9e2228?style=for-the-badge" alt="Bahasa Indonesia"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-Baca-2b2b33?style=for-the-badge" alt="English"></a>
+</p>
+
+# FATAL FRAME II: Crimson Butterfly REMAKE — Mod Bahasa Indonesia
 
 Mod terjemahan **Bahasa Indonesia** lengkap untuk game **FATAL FRAME II: Crimson Butterfly REMAKE** (PC / Steam — kompatibel dengan versi terbaru **v1.04** / `data_svn 18127`).
 
