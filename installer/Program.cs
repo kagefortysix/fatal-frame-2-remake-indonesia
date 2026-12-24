@@ -13,7 +13,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
-[assembly: AssemblyTitle("FATAL FRAME II Remake — Patch Bahasa Indonesia")]
+[assembly: AssemblyTitle("FATAL FRAME II Remake — Mod Bahasa Indonesia")]
 [assembly: AssemblyDescription("Installer Mod Terjemahan Bahasa Indonesia untuk FATAL FRAME II: Crimson Butterfly REMAKE (v1.04)")]
 [assembly: AssemblyCompany("kagefortysix")]
 [assembly: AssemblyProduct("FF2R Bahasa Indonesia Mod")]
@@ -205,7 +205,7 @@ namespace FF2RInstaller
 
         public InstallerForm(string initialPath)
         {
-            Text = "FATAL FRAME II Remake — Patch Bahasa Indonesia";
+            Text = "FATAL FRAME II Remake — Mod Bahasa Indonesia";
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
@@ -290,7 +290,7 @@ namespace FF2RInstaller
 
             var lblSub = new Label
             {
-                Text = "Untuk game versi v1.04  \u00B7  Backup otomatis sebelum pemasangan",
+                Text = "Untuk game versi v1.04  \u00B7  Backup otomatis",
                 Font = new Font("Segoe UI", 8.5f),
                 ForeColor = Color.FromArgb(142, 142, 152),
                 Location = new Point(rightX, 49),
