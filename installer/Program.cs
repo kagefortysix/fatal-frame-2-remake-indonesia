@@ -277,23 +277,23 @@ namespace FF2RInstaller
             };
             Controls.Add(_poster);
 
-            // Title & Subtitle
+            // Header Info (Version & Backup note)
             var lblTitle = new Label
             {
-                Text = "Instalasi",
-                Font = new Font("Segoe UI Semibold", 11.5f, FontStyle.Regular, GraphicsUnit.Point),
-                ForeColor = Color.FromArgb(242, 242, 245),
-                Location = new Point(rightX, 24),
+                Text = "Untuk Game Versi v1.04",
+                Font = new Font("Segoe UI Semibold", 11f, FontStyle.Regular, GraphicsUnit.Point),
+                ForeColor = Color.FromArgb(240, 240, 244),
+                Location = new Point(rightX, 26),
                 Size = new Size(rightW, 24)
             };
             Controls.Add(lblTitle);
 
             var lblSub = new Label
             {
-                Text = "Untuk game versi v1.04  \u00B7  Backup otomatis",
+                Text = "Backup otomatis",
                 Font = new Font("Segoe UI", 8.5f),
                 ForeColor = Color.FromArgb(142, 142, 152),
-                Location = new Point(rightX, 49),
+                Location = new Point(rightX, 51),
                 Size = new Size(rightW, 20)
             };
             Controls.Add(lblSub);
