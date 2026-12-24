@@ -1,8 +1,8 @@
-# FATAL FRAME II: Crimson Butterfly REMAKE — Mod Bahasa Indonesia
+﻿# FATAL FRAME II: Crimson Butterfly REMAKE â€” Mod Bahasa Indonesia
 
-Mod terjemahan **Bahasa Indonesia** lengkap untuk game **FATAL FRAME II: Crimson Butterfly REMAKE** (PC / Steam — kompatibel dengan versi terbaru **v1.04** / `data_svn 18127`).
+Mod terjemahan **Bahasa Indonesia** lengkap untuk game **FATAL FRAME II: Crimson Butterfly REMAKE** (PC / Steam â€” kompatibel dengan versi terbaru **v1.04** / `data_svn 18127`).
 
-> **Catatan:** Terjemahan pada mod ini dibuat dengan bantuan **AI (LLM)** menggunakan panduan glosarium istilah khusus (*glossary*) dan validasi otomatis untuk seluruh tag, kode kontrol, serta placeholder game. Sebagian kalimat atau nuansa dialog mungkin belum sepenuhnya diuji di setiap adegan — masukan, koreksi, maupun Pull Request dari komunitas sangat terbuka!
+> **Catatan:** Terjemahan pada mod ini dibuat dengan bantuan **AI (LLM)** menggunakan panduan glosarium istilah khusus (*glossary*) dan validasi otomatis untuk seluruh tag, kode kontrol, serta placeholder game. Sebagian kalimat atau nuansa dialog mungkin belum sepenuhnya diuji di setiap adegan â€” masukan, koreksi, maupun Pull Request dari komunitas sangat terbuka!
 
 ## Fitur & Cakupan Terjemahan
 - **5.954 entri teks** (100% teks aktif di dalam game) diterjemahkan ke Bahasa Indonesia:
@@ -14,12 +14,12 @@ Mod terjemahan **Bahasa Indonesia** lengkap untuk game **FATAL FRAME II: Crimson
 
 ### Opsi 1: Installer `.exe` Otomatis (Rekomendasi)
 1. Unduh `FF2R-BahasaIndonesia-Installer-vX.X.X.exe` dari halaman [**Releases**](https://github.com/kagefortysix/fatal-frame-2-remake-indonesia/releases/latest).
-2. Jalankan file `.exe` — folder game akan terdeteksi otomatis (default Steam: `C:\Program Files (x86)\Steam\steamapps\common\FatalFrameII`, atau pilih lewat tombol **Browse**).
+2. Jalankan file `.exe` â€” folder game akan terdeteksi otomatis (default Steam: `C:\Program Files (x86)\Steam\steamapps\common\FatalFrameII`, atau pilih lewat tombol **Browse**).
 3. Klik **Pasang Mod**. Installer akan mem-backup file asli secara otomatis (`.bak_orig`) sebelum memasang mod.
 4. Untuk mengembalikan game ke Bahasa Inggris asli kapan saja, buka lagi installer dan klik **Uninstall**.
 
 ### Opsi 2: Copy-Paste Manual (via ZIP)
-1. Unduh `FF2R-ID-vX.X.X-game1.04.zip` dari halaman **Releases**.
+1. Unduh `FF2R-BahasaIndonesia-Manual-vX.X.X.zip` dari halaman **Releases**.
 2. **Backup dulu** dua file asli di folder instalasi game kamu:
    - `archive\archive_06.lnk`
    - `archive\load_inf_06.bin`
