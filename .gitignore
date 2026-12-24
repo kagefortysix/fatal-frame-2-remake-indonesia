@@ -1,0 +1,15 @@
+# Original game backups & generated outputs
+backup_old_version/
+build/
+extracted/
+batches/
+translations_v100_archive/
+translate_workflow.py
+validation_report.json
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

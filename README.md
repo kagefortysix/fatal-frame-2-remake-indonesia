@@ -1,0 +1,43 @@
+# FATAL FRAME II: Crimson Butterfly REMAKE — Mod Bahasa Indonesia
+
+Mod terjemahan **Bahasa Indonesia** lengkap untuk game **FATAL FRAME II: Crimson Butterfly REMAKE** (PC / Steam — kompatibel dengan versi terbaru **v1.04** / `data_svn 18127`).
+
+> **Catatan:** Terjemahan pada mod ini dibuat dengan bantuan **AI (LLM)** menggunakan panduan glosarium istilah khusus (*glossary*) dan validasi otomatis untuk seluruh tag, kode kontrol, serta placeholder game. Sebagian kalimat atau nuansa dialog mungkin belum sepenuhnya diuji di setiap adegan — masukan, koreksi, maupun Pull Request dari komunitas sangat terbuka!
+
+## Fitur & Cakupan Terjemahan
+- **5.954 entri teks** (100% teks aktif di dalam game) diterjemahkan ke Bahasa Indonesia:
+  - **Cerita & Dialog**: Subtitle event/cutscene (`EVENT`), bab (`CHAPTER`), profil karakter (`CHARACTER`), seluruh dokumen/catatan/buku kuno (`FILE`), judul film (`MOVIE_TITLE`), teka-teki (`PUZZLE`), dan petunjuk (`HINT`).
+  - **Antarmuka & Gameplay**: Menu (`MENU`), barang & jimat (`ITEM`), sistem & catatan sutradara (`SYSTEM`), peta (`MAP`), kamus istilah (`DICTIONARY`), HUD/tombol (`CAPTION`), notifikasi (`NOTICE`), tutorial (`TUTORIAL`), catatan bermain (`PLAY_RECORD`), trofi/achievement (`TROPHY`), dan pesan sistem PC (`PC`).
+- **Validasi otomatis (0 error)**: Seluruh tag warna, ikon tombol kontrol, placeholder (`{}`, `%ls`, `[[ID]]`), dan pemisah kotak dialog (`#`) terjaga utuh.
+
+## Cara Pemasangan
+
+### Opsi 1: Copy-Paste Langsung (Paling Mudah — via Releases)
+1. Unduh file ZIP mod terbaru dari halaman **Releases**.
+2. **Backup dulu** dua file asli di folder instalasi game kamu:
+   - `archive\archive_06.lnk`
+   - `archive\load_inf_06.bin`
+3. Ekstrak folder `archive` dari ZIP ke folder utama game (timpa/replace saat diminta).
+4. Jalankan game dan pastikan bahasa teks diatur ke **English** (mod ini menggantikan slot bahasa Inggris).
+
+### Opsi 2: Build & Pasang via Skrip Python (Untuk Kontributor / Edit Teks)
+1. Pastikan Python 3.10+ terpasang.
+2. Jalankan perintah berikut (ganti path sesuai lokasi instalasi game kamu):
+   ```powershell
+   python ff2r_tool.py --game-dir "LOKASI_FOLDER_GAME" extract
+   python ff2r_tool.py --game-dir "LOKASI_FOLDER_GAME" validate
+   python ff2r_tool.py --game-dir "LOKASI_FOLDER_GAME" build
+   python ff2r_tool.py --game-dir "LOKASI_FOLDER_GAME" install
+   ```
+3. Untuk mengembalikan ke Bahasa Inggris asli:
+   ```powershell
+   python ff2r_tool.py --game-dir "LOKASI_FOLDER_GAME" uninstall
+   ```
+
+## Kontribusi & Perbaikan Terjemahan
+- Seluruh teks terjemahan tersimpan dalam format JSON yang mudah diedit di [`translations/v104_id.json`](translations/v104_id.json) dengan acuan istilah di [`glossary.md`](glossary.md).
+- Untuk perbaikan cepat, kamu juga bisa menambahkan entri override di `translations/fixes.json` dengan format `{"KATEGORI:INDEX": "Teks baru"}`.
+- Setelah mengedit, jalankan `python ff2r_tool.py validate` untuk memastikan tidak ada tag atau placeholder yang rusak sebelum membuat Pull Request atau build ulang.
+
+## Disclaimer
+Proyek ini adalah mod terjemahan buatan penggemar (*fan translation*) non-komersial dan tidak berafiliasi dengan KOEI TECMO GAMES. Seluruh hak cipta game dan aset asli dimiliki oleh pemilik resminya.
