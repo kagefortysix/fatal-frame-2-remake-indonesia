@@ -280,7 +280,7 @@ namespace FF2RInstaller
             // Title & Subtitle
             var lblTitle = new Label
             {
-                Text = "Terjemahan Bahasa Indonesia",
+                Text = "Instalasi",
                 Font = new Font("Segoe UI Semibold", 11.5f, FontStyle.Regular, GraphicsUnit.Point),
                 ForeColor = Color.FromArgb(242, 242, 245),
                 Location = new Point(rightX, 24),
