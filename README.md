@@ -50,5 +50,8 @@ Mod terjemahan **Bahasa Indonesia** lengkap untuk game **FATAL FRAME II: Crimson
 - Untuk perbaikan cepat, kamu juga bisa menambahkan entri override di `translations/fixes.json` dengan format `{"KATEGORI:INDEX": "Teks baru"}`.
 - Setelah mengedit, jalankan `python ff2r_tool.py validate` untuk memastikan tidak ada tag atau placeholder yang rusak sebelum membuat Pull Request atau build ulang.
 
+## Catatan VirusTotal (False Positive)
+Installer `.exe` ini dibuat dengan **Inno Setup 6** dan bersifat **100% open-source** (source code tersedia di [`installer/ff2r_id_setup.iss`](installer/ff2r_id_setup.iss)). Karena file `.exe` belum ditandatangani sertifikat *Code Signing* berbayar serta membungkus file arsip terkompresi `archive_06.lnk`, beberapa engine antivirus berbasis AI minor dapat menampilkan *false positive* di VirusTotal, sementara **Microsoft Defender** dan antivirus utama lainnya menyatakan file ini aman. Jika ragu, kamu bisa menggunakan paket **Manual ZIP (`FF2R-BahasaIndonesia-Manual-vX.X.X.zip`)** yang tidak mengandung file `.exe` sama sekali.
+
 ## Disclaimer
 Proyek ini adalah mod terjemahan buatan penggemar (*fan translation*) non-komersial dan tidak berafiliasi dengan KOEI TECMO GAMES. Seluruh hak cipta game dan aset asli dimiliki oleh pemilik resminya.

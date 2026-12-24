@@ -44,15 +44,18 @@ A complete **Indonesian (Bahasa Indonesia)** translation mod for **FATAL FRAME I
    ```powershell
    python ff2r_tool.py --game-dir "YOUR_GAME_FOLDER" uninstall
    ```
-4. To compile the standalone Windows GUI installer (`.exe`) using the built-in .NET Framework 4.x compiler (`csc.exe`):
+4. To compile the standalone Windows installer (`.exe`) using **Inno Setup 6**:
    ```powershell
-   powershell -ExecutionPolicy Bypass -File installer\build_exe.ps1
+   ISCC.exe installer\ff2r_id_setup.iss
    ```
 
 ## Contributing & Improving Translations
 - All translated strings are stored in plain JSON at [`translations/v104_id.json`](translations/v104_id.json), following the terminology reference in [`glossary.md`](glossary.md).
 - For quick overrides, you can also add entries to `translations/fixes.json` using the format `{"CATEGORY:INDEX": "Updated text"}`.
 - After editing, run `python ff2r_tool.py validate` to verify that all control tags and placeholders remain intact before opening a Pull Request or rebuilding.
+
+## VirusTotal Note (False Positive)
+The `.exe` installer is built with **Inno Setup 6** and is **100% open-source** (source script available at [`installer/ff2r_id_setup.iss`](installer/ff2r_id_setup.iss)). Because the executable is unsigned (no paid Code Signing certificate) and bundles the compressed `archive_06.lnk` game archive, a few minor AI-based heuristic scanners on VirusTotal may report a false positive, while **Microsoft Defender** and all major antivirus engines report it as clean. If you prefer not to run any `.exe`, you can use the **Manual ZIP (`FF2R-BahasaIndonesia-Manual-vX.X.X.zip`)**, which contains no executables at all.
 
 ## Disclaimer
 This project is a free, non-commercial fan translation mod and is not affiliated with KOEI TECMO GAMES. All game copyrights and original assets belong to their respective owners.
