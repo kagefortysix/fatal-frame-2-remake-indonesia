@@ -6,7 +6,9 @@ batches/
 translations_v100_archive/
 translate_workflow.py
 validation_report.json
+installer/assets/mod_payload.zip
 *.zip
+*.exe
 
 # Python
 __pycache__/

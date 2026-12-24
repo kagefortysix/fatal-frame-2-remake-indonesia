@@ -12,15 +12,21 @@ Mod terjemahan **Bahasa Indonesia** lengkap untuk game **FATAL FRAME II: Crimson
 
 ## Cara Pemasangan
 
-### Opsi 1: Copy-Paste Langsung (Paling Mudah — via Releases)
-1. Unduh file ZIP mod terbaru dari halaman **Releases**.
+### Opsi 1: Installer `.exe` Otomatis (Rekomendasi)
+1. Unduh `FF2R-BahasaIndonesia-Installer-v1.0.0.exe` dari halaman [**Releases**](https://github.com/kagefortysix/fatal-frame-2-remake-indonesia/releases/latest).
+2. Jalankan file `.exe` — folder game akan terdeteksi otomatis (default Steam: `C:\Program Files (x86)\Steam\steamapps\common\FatalFrameII`, atau pilih lewat tombol **Browse**).
+3. Klik **Pasang Mod**. Installer akan mem-backup file asli secara otomatis (`.bak_orig`) sebelum memasang mod.
+4. Untuk mengembalikan game ke Bahasa Inggris asli kapan saja, buka lagi installer dan klik **Uninstall**.
+
+### Opsi 2: Copy-Paste Manual (via ZIP)
+1. Unduh `FF2R-ID-v1.0.0-game1.04.zip` dari halaman **Releases**.
 2. **Backup dulu** dua file asli di folder instalasi game kamu:
    - `archive\archive_06.lnk`
    - `archive\load_inf_06.bin`
 3. Ekstrak folder `archive` dari ZIP ke folder utama game (timpa/replace saat diminta).
 4. Jalankan game dan pastikan bahasa teks diatur ke **English** (mod ini menggantikan slot bahasa Inggris).
 
-### Opsi 2: Build & Pasang via Skrip Python (Untuk Kontributor / Edit Teks)
+### Opsi 3: Build & Pasang via Skrip Python (Untuk Kontributor / Edit Teks)
 1. Pastikan Python 3.10+ terpasang.
 2. Jalankan perintah berikut (ganti path sesuai lokasi instalasi game kamu):
    ```powershell

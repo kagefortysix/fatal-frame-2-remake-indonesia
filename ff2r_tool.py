@@ -17,7 +17,7 @@ from pathlib import Path
 
 DEFAULT_GAME_DIR = os.environ.get(
     "FF2R_GAME_DIR",
-    r"C:\Program Files (x86)\Steam\steamapps\common\FATAL FRAME II Crimson Butterfly REMAKE",
+    r"C:\Program Files (x86)\Steam\steamapps\common\FatalFrameII",
 )
 WORKSPACE_DIR = Path(__file__).resolve().parent
 
